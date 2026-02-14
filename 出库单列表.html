@@ -1,0 +1,125 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <title>出库单列表</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+    <link href="resources/css/axure_rp_page.css" type="text/css" rel="stylesheet"/>
+    <link href="data/styles.css" type="text/css" rel="stylesheet"/>
+    <link href="files/出库单列表/styles.css" type="text/css" rel="stylesheet"/>
+    <script src="resources/scripts/jquery-3.7.1.min.js"></script>
+    <script src="resources/scripts/axure/axQuery.js"></script>
+    <script src="resources/scripts/axure/globals.js"></script>
+    <script src="resources/scripts/axutils.js"></script>
+    <script src="resources/scripts/axure/annotation.js"></script>
+    <script src="resources/scripts/axure/axQuery.std.js"></script>
+    <script src="resources/scripts/axure/doc.js"></script>
+    <script src="resources/scripts/messagecenter.js"></script>
+    <script src="resources/scripts/axure/events.js"></script>
+    <script src="resources/scripts/axure/recording.js"></script>
+    <script src="resources/scripts/axure/action.js"></script>
+    <script src="resources/scripts/axure/expr.js"></script>
+    <script src="resources/scripts/axure/geometry.js"></script>
+    <script src="resources/scripts/axure/flyout.js"></script>
+    <script src="resources/scripts/axure/model.js"></script>
+    <script src="resources/scripts/axure/repeater.js"></script>
+    <script src="resources/scripts/axure/sto.js"></script>
+    <script src="resources/scripts/axure/utils.temp.js"></script>
+    <script src="resources/scripts/axure/variables.js"></script>
+    <script src="resources/scripts/axure/drag.js"></script>
+    <script src="resources/scripts/axure/move.js"></script>
+    <script src="resources/scripts/axure/visibility.js"></script>
+    <script src="resources/scripts/axure/style.js"></script>
+    <script src="resources/scripts/axure/adaptive.js"></script>
+    <script src="resources/scripts/axure/tree.js"></script>
+    <script src="resources/scripts/axure/init.temp.js"></script>
+    <script src="resources/scripts/axure/legacy.js"></script>
+    <script src="resources/scripts/axure/viewer.js"></script>
+    <script src="resources/scripts/axure/math.js"></script>
+    <script src="resources/scripts/axure/jquery.nicescroll.min.js"></script>
+    <script src="data/document.js"></script>
+    <script src="files/出库单列表/data.js"></script>
+    <script type="text/javascript">
+      $axure.utils.getTransparentGifPath = function() { return 'resources/images/transparent.gif'; };
+      $axure.utils.getOtherPath = function() { return 'resources/Other.html'; };
+      $axure.utils.getReloadPath = function() { return 'resources/reload.html'; };
+    </script>
+  </head>
+  <body>
+    <div id="base" class="">
+
+      <!-- Unnamed (矩形) -->
+      <div id="u0" class="ax_default heading_2">
+        <div id="u0_div" class=""></div>
+        <div id="u0_text" class="text ">
+          <p><span>在途仓丢件出库单</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u1" class="ax_default paragraph">
+        <img id="u1_img" class="img " src="images/出库单列表/u1.svg"/>
+        <div id="u1_text" class="text ">
+          <p><span style="color:rgba(0, 0, 0, 0.8470588235294118);">1. 出库单中，支持用户创建在途仓的丢件出库单。</span></p><p><span style="color:rgba(0, 0, 0, 0.8470588235294118);">2. 前端页面需支持选择在途仓Tab：</span></p><p><span style="color:rgba(0, 0, 0, 0.8470588235294118);">- 出库类型：必填，单选下拉，枚举值：丢件出库；</span></p><p><span style="color:rgba(0, 0, 0, 0.8470588235294118);">- 出库仓：必填，带搜索的单选下拉，枚举值：全部在途仓</span></p><p><span style="color:rgba(0, 0, 0, 0.8470588235294118);">- 关联外部单号：</span><span style="color:rgba(217, 0, 27, 0.8470588235294118);">必填</span><span style="color:rgba(0, 0, 0, 0.8470588235294118);">，按提示：请填写目的仓调拨入库单号。</span></p><p><span style="color:rgba(0, 0, 0, 0.8470588235294118);"><br></span></p><p><span style="color:rgba(0, 0, 0, 0.8470588235294118);">点击保存时，校验：</span></p><p><span style="color:rgba(0, 0, 0, 0.8470588235294118);">- 校验关联外部单号是否存在，即是否能在目的仓入库单号/配送货件号中找到相同的外部单号，否则报错：关联外部单号不存在，请检查！</span></p><p><span style="color:rgba(0, 0, 0, 0.8470588235294118);">- 校验丢件出库数量</span><span style="color:rgba(217, 0, 27, 0.8470588235294118);">≤</span><span style="color:rgba(0, 0, 0, 0.8470588235294118);">在途仓该SKU该货件剩余可出库数，否则报错：该SKU出库数已大于该SKU该货件的剩余可出库数！<br><br>点击提交时，校验：</span></p><p><span style="color:rgba(0, 0, 0, 0.8470588235294118);">- 校验丢件出库数量</span><span style="color:rgba(217, 0, 27, 0.8470588235294118);">≤</span><span style="color:rgba(0, 0, 0, 0.8470588235294118);">在途仓该SKU该货件剩余可出库数，否则报错：该SKU出库数已大于该SKU该货件的剩余可出库数！</span></p><p><span style="color:rgba(0, 0, 0, 0.8470588235294118);">举例：</span></p><p><span style="color:rgba(0, 0, 0, 0.8470588235294118);">SKU001，FBA货件号=F001，在途仓入库总数=10件。</span></p><p><span style="color:rgba(0, 0, 0, 0.8470588235294118);">F001，SKU001，在途仓已出库4件，</span></p><p><span style="color:rgba(0, 0, 0, 0.8470588235294118);">未提交的丢件出库数=4，OUT01</span></p><p><span style="color:rgba(0, 0, 0, 0.8470588235294118);">则本次OUT02最大可出库数=10-4=6件。<br>若OUT02提交后，再提交OUT01，提交OUT01时报错：该SKU出库数已大于该SKU该货件的剩余可出库数！</span></p><p><span style="color:rgba(0, 0, 0, 0.8470588235294118);"><br></span></p><p><span style="color:rgba(0, 0, 0, 0.8470588235294118);">3. 丢件出库单创建成功后，自动流转到【待提交】状态。单据提交后，自动流转到【已出库】状态，已出库后，生成在途仓库存流水。在途仓只构建在库的库存流水，不构建在途、可用、待出库的库存流水。</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u2" class="ax_default heading_2">
+        <div id="u2_div" class=""></div>
+        <div id="u2_text" class="text ">
+          <p><span>在途仓调拨出库单</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u3" class="ax_default paragraph">
+        <img id="u3_img" class="img " src="images/出库单列表/u3.svg"/>
+        <div id="u3_text" class="text ">
+          <p><span style="color:rgba(0, 0, 0, 0.8470588235294118);">1. 根据目的仓的调拨入库的</span><span style="color:rgba(217, 0, 27, 0.8470588235294118);">台账</span><span style="color:rgba(0, 0, 0, 0.8470588235294118);">，自动构建在途仓的调拨出库单</span></p><p><span style="color:rgba(0, 0, 0, 0.8470588235294118);"><br></span></p><p><span style="color:rgba(0, 0, 0, 0.8470588235294118);">2. 要校验SKU的出库数量，不得大于该货件的最大可出库数量，否则报错：该SKU本次需出库数xx已大于该SKU该货件的剩余可出库数xxx</span></p><p><span style="color:rgba(0, 0, 0, 0.8470588235294118);">举例：</span></p><p><span style="color:rgba(0, 0, 0, 0.8470588235294118);">SKU001，FBA货件号=F001，在途仓入库总数=10件。</span></p><p><span style="color:rgba(0, 0, 0, 0.8470588235294118);">F001，SKU001，在途仓已出库4件，OUT01</span></p><p><span style="color:rgba(0, 0, 0, 0.8470588235294118);">未提交的丢件出库数=4，OUT02。</span></p><p><span style="color:rgba(0, 0, 0, 0.8470588235294118);">则本次OUT02最大可出库数=10-4=6件。</span></p><p><span style="color:rgba(0, 0, 0, 0.8470588235294118);"><br></span></p><p><span style="color:rgba(0, 0, 0, 0.8470588235294118);">3. 关联外部单号：传目的仓调拨入库单号，比如：FBA的货件号，或者是万邑通的入库单号</span></p><p><span style="color:rgba(0, 0, 0, 0.8470588235294118);"><br></span></p><p><span style="color:rgba(0, 0, 0, 0.8470588235294118);">4. 发生时间需要记录目的仓流水创建时间，而不是系统自动创建的时间</span></p><p><span style="color:rgba(0, 0, 0, 0.8470588235294118);"><br></span></p><p><span style="color:rgba(0, 0, 0, 0.8470588235294118);">5. 单据创建成功后，自动流转到【已出库】状态，生产在途仓库存流水。</span></p><p><span style="color:rgba(0, 0, 0, 0.8470588235294118);"><br></span></p><p><span style="color:rgba(0, 0, 0, 0.8470588235294118);">5. 若单据创建</span><span style="color:rgba(217, 0, 27, 0.8470588235294118);">失败</span><span style="color:rgba(0, 0, 0, 0.8470588235294118);">：该数据显示</span><span style="color:rgba(217, 0, 27, 0.8470588235294118);">在异常数据页面，需要用户手工处理。</span><span style="color:rgba(0, 0, 0, 0.8470588235294118);">该在途仓该货物编码的后续出入库数据、台账、明细账数据都</span><span style="color:rgba(217, 0, 27, 0.8470588235294118);">暂停构建</span><span style="color:rgba(0, 0, 0, 0.8470588235294118);">，连带目的仓的调拨入库的台账、明细账都暂停构建，</span><span style="color:#D9001B;">重试成功</span><span style="color:rgba(217, 0, 27, 0.8470588235294118);">后，后续的数据方可继续流转。</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (组合) -->
+      <div id="u4" class="ax_default" data-left="202" data-top="571" data-width="89" data-height="102" layer-opacity="1">
+
+        <!-- Unnamed (组合) -->
+        <div id="u5" class="ax_default" data-left="202" data-top="571" data-width="89" data-height="102" layer-opacity="1">
+
+          <!-- Unnamed (矩形) -->
+          <div id="u6" class="ax_default _形状1">
+            <div id="u6_div" class=""></div>
+            <div id="u6_text" class="text " style="display:none; visibility: hidden">
+              <p></p>
+            </div>
+          </div>
+
+          <!-- Unnamed (矩形) -->
+          <div id="u7" class="ax_default _形状1">
+            <div id="u7_div" class=""></div>
+            <div id="u7_text" class="text ">
+              <p><span>手工出库</span></p>
+            </div>
+          </div>
+
+          <!-- Unnamed (矩形) -->
+          <div id="u8" class="ax_default _形状1">
+            <div id="u8_div" class=""></div>
+            <div id="u8_text" class="text ">
+              <p><span>codo仓</span></p>
+            </div>
+          </div>
+
+          <!-- Unnamed (矩形) -->
+          <div id="u9" class="ax_default _形状1">
+            <div id="u9_div" class=""></div>
+            <div id="u9_text" class="text ">
+              <p><span>在途仓</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="resources/scripts/axure/ios.js"></script>
+  </body>
+</html>

@@ -1,0 +1,69 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <title>入库单</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+    <link href="resources/css/axure_rp_page.css" type="text/css" rel="stylesheet"/>
+    <link href="data/styles.css" type="text/css" rel="stylesheet"/>
+    <link href="files/入库单/styles.css" type="text/css" rel="stylesheet"/>
+    <script src="resources/scripts/jquery-3.7.1.min.js"></script>
+    <script src="resources/scripts/axure/axQuery.js"></script>
+    <script src="resources/scripts/axure/globals.js"></script>
+    <script src="resources/scripts/axutils.js"></script>
+    <script src="resources/scripts/axure/annotation.js"></script>
+    <script src="resources/scripts/axure/axQuery.std.js"></script>
+    <script src="resources/scripts/axure/doc.js"></script>
+    <script src="resources/scripts/messagecenter.js"></script>
+    <script src="resources/scripts/axure/events.js"></script>
+    <script src="resources/scripts/axure/recording.js"></script>
+    <script src="resources/scripts/axure/action.js"></script>
+    <script src="resources/scripts/axure/expr.js"></script>
+    <script src="resources/scripts/axure/geometry.js"></script>
+    <script src="resources/scripts/axure/flyout.js"></script>
+    <script src="resources/scripts/axure/model.js"></script>
+    <script src="resources/scripts/axure/repeater.js"></script>
+    <script src="resources/scripts/axure/sto.js"></script>
+    <script src="resources/scripts/axure/utils.temp.js"></script>
+    <script src="resources/scripts/axure/variables.js"></script>
+    <script src="resources/scripts/axure/drag.js"></script>
+    <script src="resources/scripts/axure/move.js"></script>
+    <script src="resources/scripts/axure/visibility.js"></script>
+    <script src="resources/scripts/axure/style.js"></script>
+    <script src="resources/scripts/axure/adaptive.js"></script>
+    <script src="resources/scripts/axure/tree.js"></script>
+    <script src="resources/scripts/axure/init.temp.js"></script>
+    <script src="resources/scripts/axure/legacy.js"></script>
+    <script src="resources/scripts/axure/viewer.js"></script>
+    <script src="resources/scripts/axure/math.js"></script>
+    <script src="resources/scripts/axure/jquery.nicescroll.min.js"></script>
+    <script src="data/document.js"></script>
+    <script src="files/入库单/data.js"></script>
+    <script type="text/javascript">
+      $axure.utils.getTransparentGifPath = function() { return 'resources/images/transparent.gif'; };
+      $axure.utils.getOtherPath = function() { return 'resources/Other.html'; };
+      $axure.utils.getReloadPath = function() { return 'resources/reload.html'; };
+    </script>
+  </head>
+  <body>
+    <div id="base" class="">
+
+      <!-- Unnamed (矩形) -->
+      <div id="u5184" class="ax_default paragraph">
+        <img id="u5184_img" class="img " src="images/入库单/u5184.svg"/>
+        <div id="u5184_text" class="text ">
+          <p><span>1. 入库单，入库类型=其他入库，增加入库理由=加工业务丢件找回入库，入库仓支持选择CN仓</span></p><p><span><br></span></p><p><span>- 当用户选择该入库类型时，关联外部单号处，必填：加工单号</span></p><p><span>- 加工业务丢件找回时，系统校验：加工单号是否存在，否则报错：加工单号不存在！</span></p><p><span><br></span></p><p><span>- 当用户填写好加工单号/货物编码、数量时，系统校验：</span></p><p><span><br></span></p><p><span>- - 校验加工仓+加工单号+货物编码/返修仓+加工单号+货物编码是否存在丢件出库单，否则报错：单号xxx、货物编码xxx不存在丢件出库单，无法丢件找回入库</span></p><p><span><br></span></p><p><span>- - 需按照加工单号+货物编码记录总丢件数、历史找回数。校验本次丢件找回数+历史丢件找回数≤总丢件出库数，否则报错：本次丢件找回数xxx+历史丢件找回数xxx已大于总丢件数xxx，丢件找回入库单创建失败！举例：</span></p><p><span>- - -SKU001，加工单号=J01</span></p><p><span>- - -加工仓总丢件出库数=9，单号OUT01</span></p><p><span>- - -待提交的丢件找回入库数=7，单号IN01</span></p><p><span>- - -已完成的丢件找回数=2，单号IN02</span></p><p><span>- - -则本次IN03入库单最大可丢件找回入库数9-2=7</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u5185" class="ax_default heading_2">
+        <div id="u5185_div" class=""></div>
+        <div id="u5185_text" class="text ">
+          <p><span>手工创建CN仓加工业务丢件找回入库单</span></p>
+        </div>
+      </div>
+    </div>
+    <script src="resources/scripts/axure/ios.js"></script>
+  </body>
+</html>
